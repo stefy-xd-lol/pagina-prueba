@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SolarStef.com | Energía solar en La Calera</title>
+    <link rel="icon" href="recursos/logo.svg" />
+    <link rel="stylesheet" href="estilos/sitio.css" />
+    <script defer src="scripts/sitio.js"></script>
+  </head>
+  <body>
+    <!-- La barra queda visible mientras se recorre la página. -->
+    <header>
+      <div class="ancho fila">
+        <a class="marca" href="#inicio"
+          ><img src="recursos/logo.svg" width="46" alt="" />SolarStef<span
+            >.com</span
+          ></a
+        >
+        <button
+          id="menu"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Menú"
+        >
+          ☰
+        </button>
+        <nav id="nav">
+          <a href="#inicio">Inicio</a><a href="#productos">Productos</a
+          ><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a
+          ><a href="#beneficios">Beneficios</a
+          ><a class="boton" href="#contacto">Contacto <b>→</b></a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section id="inicio">
+        <img
+          id="foto"
+          src="recursos/150939.webp"
+          alt="Paneles solares en un campo"
+          fetchpriority="high"
+        />
+        <div class="ancho portada">
+          <div aria-live="polite">
+            <small>SolarStef.com</small>
+            <h1>Energía solar<br /><em>para tu hogar.</em></h1>
+            <p>
+              Soluciones solares para ahorrar en tu factura de luz y cuidar el
+              planeta con energía limpia.
+            </p>
+            <a class="boton" href="#productos">Ver productos <b>→</b></a>
+          </div>
+          <div class="fila controles">
+            <div id="puntos"></div>
+            <div>
+              <button aria-label="Anterior">←</button>
+              <button aria-label="Siguiente">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="productos" class="ancho bloque">
+        <div class="fila titulo">
+          <div>
+            <small>Catálogo</small>
+            <h2>Nuestros productos</h2>
+          </div>
+          <select id="filtro" aria-label="Filtrar productos">
+            <option value="Todos">Todas las categorías</option>
+            <option>Electricidad</option>
+            <option>Agua caliente</option>
+            <option>Iluminación</option>
+            <option>Bombeo</option>
+            <option>Favoritos</option>
+          </select>
+        </div>
+        <!-- JavaScript completa el catálogo y reutiliza una ventana para las fichas. -->
+        <div id="catalogo"></div>
+        <dialog aria-labelledby="nombreProducto">
+          <button id="cerrar" aria-label="Cerrar">×</button>
+          <div id="ficha"></div>
+          <a class="boton" href="#contacto" id="consultar"
+            >Consultar producto →</a
+          >
+        </dialog>
+      </section>
+      <section id="servicios">
+        <div class="ancho bloque">
+          <small>Servicios</small>
+          <h2>Te acompañamos en cada paso</h2>
+          <div class="columnas">
+            <article>
+              <em>01</em>
+              <h3>Asesoramiento</h3>
+              <p>
+                Revisamos tu factura y los horarios de consumo para elegir el
+                equipo adecuado.
+              </p>
+            </article>
+            <article>
+              <em>02</em>
+              <h3>Instalación</h3>
+              <p>
+                Estudiamos las sombras y la orientación del techo antes de
+                montar y conectar los equipos.
+              </p>
+            </article>
+            <article>
+              <em>03</em>
+              <h3>Mantenimiento</h3>
+              <p>
+                Controlamos la producción y revisamos las conexiones para
+                detectar pérdidas de rendimiento.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="nosotros" class="ancho bloque dos">
+        <img
+          src="recursos/162439.webp"
+          loading="lazy"
+          alt="Técnico instalando un panel en un techo"
+        />
+        <div>
+          <small>Nosotros</small>
+          <h2>Somos SolarStef.com</h2>
+          <p>
+            Desde La Calera, Córdoba, acercamos tecnología sustentable a
+            hogares, comercios y productores rurales.
+          </p>
+          <p>
+            Elegimos productos de calidad según las necesidades de cada lugar.
+            Desde calentar el agua de la ducha hasta regar una huerta, te
+            mostramos cómo aprovechar el sol en tu día a día.
+          </p>
+          <a href="#contacto" class="boton">Hablemos →</a>
+        </div>
+      </section>
+      <section id="beneficios">
+        <div class="ancho bloque">
+          <small>Beneficios</small>
+          <h2>¿Por qué elegir energía solar?</h2>
+          <ul>
+            <li>
+              <strong>Ahorro.</strong> Al generar electricidad, comprás menos
+              energía de la red.
+            </li>
+            <li>
+              <strong>Fuente renovable.</strong> La luz del sol se renueva cada
+              día.
+            </li>
+            <li>
+              <strong>Menor impacto ambiental.</strong> Los paneles producen
+              electricidad sin quemar combustibles.
+            </li>
+            <li>
+              <strong>Aprovechamiento del sol.</strong> Podés usar el calor del
+              techo para calentar agua.
+            </li>
+            <li>
+              <strong>Más independencia.</strong> Con baterías y un inversor de
+              respaldo podés mantener equipos esenciales durante cortes.
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section id="contacto" class="ancho bloque dos">
+        <div>
+          <small>Contacto</small>
+          <h2>Contanos tu proyecto</h2>
+          <p>La Calera, Córdoba · Argentina</p>
+          <p>
+            Simulación escolar. Usá datos ficticios. El formulario no guarda ni
+            envía información.
+          </p>
+          <button id="ejemplo">Completar con datos de ejemplo</button>
+        </div>
+        <form>
+          <label
+            >Nombre<input
+              required
+              maxlength="80"
+              placeholder="Tu nombre"
+              pattern=".*\S.*"
+          /></label>
+          <label
+            >Correo electrónico<input
+              required
+              type="email"
+              placeholder="nombre@ejemplo.com"
+          /></label>
+          <label
+            >Teléfono<input
+              required
+              type="tel"
+              pattern="[+]?[0-9]{7,15}"
+              placeholder="Solo números, con código de área"
+          /></label>
+          <label
+            >Consulta<textarea
+              required
+              rows="4"
+              placeholder="¿En qué podemos ayudarte?"
+            ></textarea>
+          </label>
+          <button class="boton">Simular envío por WhatsApp →</button
+          ><output role="status"></output>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="ancho fila">
+        <a href="#inicio">SolarStef.com ↑</a
+        ><span>Proyecto escolar · Pro-A La Calera · 4.º año</span>
+        <div>
+          Explorá energía solar en
+          <a href="https://www.instagram.com/explore/tags/energiasolar/"
+            >Instagram</a
+          >
+          ·
+          <a href="https://www.youtube.com/results?search_query=energia+solar"
+            >YouTube</a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
